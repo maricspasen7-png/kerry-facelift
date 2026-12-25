@@ -60,6 +60,7 @@ h1{font-size:clamp(50px,8.3vw,136px);line-height:.94;pointer-events:none!importa
 .by1{display:flex;align-items:center;gap:18px;margin:26px 0 28px;max-width:470px}
 .by1 img{width:92px;height:92px;border-radius:50%;border:2px solid #fff;flex:none}
 .by1 strong{display:block;font:400 32px/1.1 var(--d)}.by1 span{display:block;margin-top:5px;line-height:1.45}
+.by1 i{font-style:normal}
 /* surgeon */
 .lib{position:relative;padding:0;background:#170806;overflow:hidden;min-height:min(56vw,820px);display:grid;align-items:center}
 .lib>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 50%}
@@ -187,55 +188,58 @@ footer p+p{margin-top:12px}
 [hidden]{display:none!important}
 
 @media(max-width:820px){
- section{padding-block:76px}
+ section{padding-block:68px}
+ .say,.lib .tx,.did .w,.story h2,.lead,.ang .w,.days,.blush h2,.note,.doc .tx,.rev,.faq h2,.ofs h2,.ofc header,form,footer{text-align:center}
+ .lead,.lib p,.did dd,.did .q p,.doc p,.ang .fine,.days p,.note p,.rev figcaption,.ofc p,form .fine,footer p{text-wrap:balance;margin-inline:auto}
  .hero{display:flex;flex-direction:column}
  .face{position:relative;width:100%;max-width:none;height:auto;aspect-ratio:auto;flex:1 1 48svh;min-height:330px}
  .ph{-webkit-mask:linear-gradient(#000 74%,transparent);mask:linear-gradient(#000 74%,transparent)}
- .ph img{object-position:54% 44%}
- .tag{top:auto;bottom:26%}.tag.b{right:auto;left:20px}.tag.a{left:auto;right:20px}
- .knob{top:66%}
- .say{align-self:auto;margin-top:-34px;padding-bottom:26px}
+ .ph img{left:-7%;width:107%;max-width:none;object-position:53% 44%}.ph .bf{clip-path:inset(0 calc((100% - var(--x))/1.07) 0 0)}
+ .face{--x:50%}.knob{top:80%}.tag{top:80%;transform:translateY(-50%)}.tag.b{right:auto;left:var(--g)}.tag.a{left:auto;right:var(--g)}
+ .say{align-self:auto;max-width:none;margin-top:-22px;padding-bottom:26px}
  h1{font-size:clamp(46px,14.2vw,84px)}
  .say p{margin:14px 0 18px;font-size:16px;line-height:1.5}
  .act .btn{flex:1}
- .by1{gap:14px;margin:16px 0 18px}.by1 img{width:78px;height:78px}.by1 strong{font-size:27px}.by1 span{font-size:15px}
- .lib{display:block;min-height:0}.lib>img{position:relative;height:auto;aspect-ratio:1/1.06;object-position:48% 50%}
+ .by1{gap:14px;justify-content:center;width:fit-content;max-width:100%;margin:16px auto 20px;text-align:left}.by1 i{display:none}.by1 div span{max-width:12em}.by1 img{width:78px;height:78px}.by1 strong{font-size:27px}.by1 span{font-size:15px}
+ .lib{display:block;min-height:0}.lib>img{position:relative;height:auto;aspect-ratio:1/1.06;object-position:49.6% 50%}
  .lib:after{inset:0 0 auto;height:auto;aspect-ratio:1/1.06;background:linear-gradient(transparent 58%,#170806)}
- .lib .tx{width:auto;padding:0 var(--g) 72px;margin-top:-54px}.lib dl{display:grid;grid-template-columns:2fr 3fr;gap:16px}.lib dt{font-size:clamp(42px,12.5vw,80px)}.lib dd{font-size:15px}
+ .lib .tx{width:auto;padding:0 var(--g) 68px;margin-top:-54px}.lib dl{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lib dt{font-size:clamp(36px,11.4vw,80px)}.lib dd{font-size:15px;max-width:7em;margin-inline:auto}
  .did{padding-top:0}.did .w{grid-template-columns:1fr;gap:40px}.did .pic{width:calc(100% + var(--g)*2);max-width:none;margin-inline:calc(var(--g)*-1);border-radius:0;aspect-ratio:1;object-position:50% 0}.did blockquote{font-size:clamp(54px,16vw,130px)}
  .top a.ic span{display:none}.top a.ic{justify-content:center;width:46px;height:46px;border-radius:50%;background:#0006}
- .story{padding-inline:0;padding-bottom:64px}.story .w{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .story{padding-inline:0;padding-bottom:56px}.story .w{display:flex;flex-direction:column;align-items:stretch;gap:0}
  .story .in{display:contents}.story h2,.lead{margin-inline:var(--g)}.player{order:1}.ch{order:2}
- .lead{margin-block:16px 26px}
+ .lead{margin:16px auto 26px;padding-inline:var(--g)}
  .player{border-radius:0;width:100%;max-height:88svh;aspect-ratio:9/15.4;margin-inline:auto}
- .cap strong{font-size:44px}
+ .cap{text-align:center}.cap strong{font-size:44px}
  .ch{display:flex;width:100%;gap:10px;overflow-x:auto;border:0;padding:14px var(--g) 6px;scroll-snap-type:x proximity;scroll-padding-inline:var(--g);scrollbar-width:none}.ch::-webkit-scrollbar{display:none}
  .ch li{flex:0 0 118px;scroll-snap-align:start}
- .ch button,.ch [aria-current=true]{display:block;padding:0;border:0}
- .ch img{width:118px;height:150px;border-radius:14px;margin-bottom:9px;border:3px solid transparent}
- .ch [aria-current=true] img{border-color:var(--pink)}
+ .ch button,.ch [aria-current=true]{display:block;padding:0;border:0;text-align:center}
+ .ch img{width:118px;height:150px;border-radius:14px;margin-bottom:9px}
+ .ch [aria-current=true] img{outline:3px solid var(--pink);outline-offset:-3px}
  .ch strong{font-size:20px}.ch time{display:block;margin-top:3px}
- .sw{width:100%}
+ .ang .hd{justify-content:center;gap:24px}.ang h2{width:100%}.sw{width:100%;max-width:420px}
  .tri{grid-template-columns:1fr 1fr}.tri div:first-child{grid-column:1/-1}
  .days{grid-template-columns:1fr;gap:0}
- .days li{display:grid;grid-template-columns:112px 1fr;gap:0 16px;padding:22px 0 26px;border-top-width:1.5px;align-items:start}
- .days b{grid-row:1/3;font-size:92px;margin:0}.days p{margin-top:4px}
- .note{grid-template-columns:1fr;margin-top:26px}
+ .days li{padding:24px 0 28px;border-top:1px solid #cf176755}
+ .days span{font:400 40px/1 var(--d);color:var(--pink);margin-right:10px}.days b{display:inline;font-size:68px;line-height:1;margin:0}.days p{margin-top:10px;max-width:21em}
+ .note{grid-template-columns:1fr;gap:16px;margin-top:0;padding-top:28px;border-top:1px solid #cf176755}
  .doc{grid-template-columns:1fr}.doc>img{aspect-ratio:4/4.7;min-height:0;height:auto}
- .doc .tx{padding:52px var(--g) 76px}
+ .doc .tx{padding:52px var(--g) 68px;max-width:none}.doc .btn{width:100%;max-width:420px}
  .rev figure:nth-child(n){grid-column:1/-1}
- .rev figure:first-child blockquote{font-size:clamp(58px,17vw,120px)}
- .ofs{padding-inline:0}.ofs h2,.ofc header{margin-inline:var(--g)}.so{margin-inline:var(--g)}.so header{margin-inline:0}
- .pics.pm,.pics.pc{display:flex;aspect-ratio:auto;height:min(76vw,380px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding-inline:var(--g);scrollbar-width:none}.pics::-webkit-scrollbar{display:none}
- .pics button{flex:none;height:100%;aspect-ratio:var(--r);max-width:86vw;scroll-snap-align:start}
+ .rev figure:first-child blockquote{font-size:clamp(46px,15vw,120px)}
+ .ofc header{display:block;margin-bottom:20px}.ofc h3{margin-bottom:12px}.ofc header p span{display:block}.ofc header p+p{margin-top:8px}.ofc header a{margin-top:6px}
+ .pics.pm,.pics.pc{width:100%;max-width:640px;margin-inline:auto;aspect-ratio:auto;grid-template-rows:auto}
+ .pics.pm{grid-template-columns:repeat(3,1fr)}.pics.pm button:nth-child(n){grid-area:auto;aspect-ratio:1}.pics.pm button:first-child{grid-column:1/-1;aspect-ratio:4/3}
+ .pics.pc{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:1.5}
  .faq .w,.book .w,footer .w{grid-template-columns:1fr}
- .book{padding-inline:12px}.book .in{padding-inline:calc(var(--g) - 12px)}
- .ops.f span{padding-inline:15px}
- footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
- .dock{position:fixed;z-index:20;inset:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--coal);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+ form{width:100%;max-width:560px;margin-inline:auto;padding:28px 18px 24px}form input[type=text]{text-align:center}
+ .ops{display:grid;grid-template-columns:1fr 1fr}.ops label:last-child:nth-child(odd){grid-column:1/-1}.ops span{justify-content:center;text-align:center;line-height:1.25;padding:8px 6px;min-height:50px}
+ footer{padding-bottom:calc(48px + env(safe-area-inset-bottom))}footer .w{justify-items:center}
+ .dock{position:fixed;z-index:20;inset:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:var(--coal);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
  .dock.up{transform:none;visibility:visible}
- .dock .btn{min-height:52px;padding:10px 22px;color:#fff}
+ .dock .btn{min-height:52px;padding:10px 22px;color:#fff;white-space:nowrap}
 }
+@media(max-width:359px){.ops span{font-size:14px;padding-inline:4px}.by1 img{width:62px;height:62px}.by1 strong{font-size:25px}.dock .btn{padding-inline:16px;font-size:15px}}
 @media(max-width:820px) and (orientation:landscape){.face{min-height:300px}.player{max-width:52vh}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
@@ -253,7 +257,7 @@ footer p+p{margin-top:12px}
   </div>
   <div class="say">
     <h1>He gave his own wife a facelift.</h1>
-    <div class="by1"><img src="img/drface.webp" width="240" height="240" alt="Dr. Anthony Berlet"><div><strong>Dr. Anthony Berlet</strong><span>Plastic surgeon, and Kerry’s husband. Drag to see his work.</span></div></div>
+    <div class="by1"><img src="img/drface.webp" width="240" height="240" alt="Dr. Anthony Berlet"><div><strong>Dr. Anthony Berlet</strong><span>Plastic surgeon, and Kerry’s husband. <i>Drag to see his work.</i></span></div></div>
     <div class="act"><a class="btn" href="#book">Request a consultation</a></div>
   </div>
 </section>
@@ -320,7 +324,7 @@ footer p+p{margin-top:12px}
 </section>
 
 <section class="rev pink"><div class="w">
-  <figure><blockquote>“I love love love my face-lift from Dr Berlet”</blockquote><figcaption>Patient review, July 2025</figcaption></figure>
+  <figure><blockquote>“I love love love my <span style="white-space:nowrap">face-lift</span> from Dr Berlet”</blockquote><figcaption>Patient review, July 2025</figcaption></figure>
   <figure><blockquote>“I am happy to look in the mirror and see a natural and younger me!”</blockquote><figcaption>Eileen Ford, face and neck lift, July 2024</figcaption></figure>
   <figure><blockquote>“I no longer have to hear how tired I look”</blockquote><figcaption>Patient review, facelift and eyelid lift, January 2026</figcaption></figure>
 </div></section>
@@ -334,9 +338,9 @@ footer p+p{margin-top:12px}
 </div></div></section>
 
 <section class="ofs dark" id="offices"><div class="w"><h2>Where you’ll see him</h2><div class="ofc">
-<article><header><h3>Manhattan</h3><div><p>1016 5th Ave, Ground Floor, New York, NY 10028</p><p>Monday to Thursday, 8 am to 5 pm. Friday, 8 am to noon.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Berlet+Plastic+Surgery+1016+5th+Ave+New+York+NY+10028" target="_blank" rel="noopener">Get directions</a></div></header><div class="pics pm"><button style="--r:1.33" aria-label="Enlarge photo: Dr. Berlet at the door of his Fifth Avenue office"><img src="img/m1.webp" alt="Dr. Berlet at the door of his Fifth Avenue office" loading="lazy"></button><button style="--r:1.33" aria-label="Enlarge photo: The waiting room"><img src="img/m2.webp" alt="The waiting room" loading="lazy"></button><button style="--r:1.33" aria-label="Enlarge photo: Dr. Berlet on Fifth Avenue, across from The Met"><img src="img/m3.webp" alt="Dr. Berlet on Fifth Avenue, across from The Met" loading="lazy"></button><button style="--r:1.33" aria-label="Enlarge photo: The building at 1016 Fifth Avenue"><img src="img/m4.webp" alt="The building at 1016 Fifth Avenue" loading="lazy"></button></div></article>
-<article><header><h3>Cedar Grove</h3><div><p>908 Pompton Ave #A1, Cedar Grove, NJ 07009</p><p>Monday to Thursday, 8 am to 5 pm. Friday, 8 am to noon.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Berlet+Plastic+Surgery+908+Pompton+Ave+Cedar+Grove+NJ+07009" target="_blank" rel="noopener">Get directions</a></div></header><div class="pics pc"><button style="--r:.75" aria-label="Enlarge photo: The front desk in Cedar Grove"><img src="img/c1.webp" alt="The front desk in Cedar Grove" loading="lazy"></button><button style="--r:2.16" aria-label="Enlarge photo: The courtyard and fountain at 908 Pompton Avenue"><img src="img/c2.webp" alt="The courtyard and fountain at 908 Pompton Avenue" loading="lazy"></button><button style="--r:2.16" aria-label="Enlarge photo: The entrance at 908 Pompton Avenue"><img src="img/c3.webp" alt="The entrance at 908 Pompton Avenue" loading="lazy"></button></div></article>
-<article class="so"><header><h3>Southampton</h3><div><p>40 W Main St, Southampton, NY 11968</p><p>Monday, Thursday, Friday and Saturday, 10 am to 4 pm.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=40+W+Main+St+Southampton+NY+11968" target="_blank" rel="noopener">Get directions</a></div></header></article>
+<article><header><h3>Manhattan</h3><div><p>1016 5th Ave, Ground Floor, <span>New York, NY 10028</span></p><p>Monday to Thursday, 8 am to 5 pm. <span>Friday, 8 am to noon.</span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=Berlet+Plastic+Surgery+1016+5th+Ave+New+York+NY+10028" target="_blank" rel="noopener">Get directions</a></div></header><div class="pics pm"><button style="--r:1.33" aria-label="Enlarge photo: Dr. Berlet at the door of his Fifth Avenue office"><img src="img/m1.webp" alt="Dr. Berlet at the door of his Fifth Avenue office" loading="lazy"></button><button style="--r:1.33" aria-label="Enlarge photo: The waiting room"><img src="img/m2.webp" alt="The waiting room" loading="lazy"></button><button style="--r:1.33" aria-label="Enlarge photo: Dr. Berlet on Fifth Avenue, across from The Met"><img src="img/m3.webp" alt="Dr. Berlet on Fifth Avenue, across from The Met" loading="lazy"></button><button style="--r:1.33" aria-label="Enlarge photo: The building at 1016 Fifth Avenue"><img src="img/m4.webp" alt="The building at 1016 Fifth Avenue" loading="lazy"></button></div></article>
+<article><header><h3>Cedar Grove</h3><div><p>908 Pompton Ave #A1, <span>Cedar Grove, NJ 07009</span></p><p>Monday to Thursday, 8 am to 5 pm. <span>Friday, 8 am to noon.</span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=Berlet+Plastic+Surgery+908+Pompton+Ave+Cedar+Grove+NJ+07009" target="_blank" rel="noopener">Get directions</a></div></header><div class="pics pc"><button style="--r:.75" aria-label="Enlarge photo: The front desk in Cedar Grove"><img src="img/c1.webp" alt="The front desk in Cedar Grove" loading="lazy"></button><button style="--r:2.16" aria-label="Enlarge photo: The courtyard and fountain at 908 Pompton Avenue"><img src="img/c2.webp" alt="The courtyard and fountain at 908 Pompton Avenue" loading="lazy"></button><button style="--r:2.16" aria-label="Enlarge photo: The entrance at 908 Pompton Avenue"><img src="img/c3.webp" alt="The entrance at 908 Pompton Avenue" loading="lazy"></button></div></article>
+<article class="so"><header><h3>Southampton</h3><div><p>40 W Main St, <span>Southampton, NY 11968</span></p><p>Monday, Thursday, Friday and Saturday, <span>10 am to 4 pm.</span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=40+W+Main+St+Southampton+NY+11968" target="_blank" rel="noopener">Get directions</a></div></header></article>
 </div></div></section>
 
 <section class="book pink" id="book"><div class="w">
@@ -368,7 +372,7 @@ footer p+p{margin-top:12px}
 {
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* before / after */
-const face=$('face'),knob=$('knob');let x=54,intro=0;
+const face=$('face'),knob=$('knob');const mid=matchMedia('(max-width:820px)').matches?50:54;let x=mid,intro=0;
 const set=p=>{x=Math.max(0,Math.min(100,p));face.style.setProperty('--x',x+'%');knob.setAttribute('aria-valuenow',Math.round(x));knob.setAttribute('aria-valuetext',Math.round(x)+'% before');
   face.querySelector('.b').style.opacity=x<22?0:1;face.querySelector('.a').style.opacity=x>80?0:1};
 const at=e=>{const r=face.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)};
@@ -377,8 +381,9 @@ face.addEventListener('pointerdown',e=>{cancelAnimationFrame(intro);drag=1;sx=e.
 face.addEventListener('pointermove',e=>{if(!drag)return;if(drag==1&&e.pointerType!='mouse'&&Math.abs(e.clientX-sx)<5)return;drag=2;at(e)});
 face.addEventListener('pointerup',e=>{if(drag==1)at(e);drag=0});face.addEventListener('pointercancel',()=>drag=0);
 knob.addEventListener('keydown',e=>{const k={ArrowLeft:-4,ArrowDown:-4,ArrowRight:4,ArrowUp:4,Home:-100,End:100}[e.key];if(k){e.preventDefault();cancelAnimationFrame(intro);set(x+k)}});
-if(!calm)addEventListener('load',()=>{const t0=performance.now()+500,K=[[0,54],[900,80],[2100,28],[3000,54]];
-  const f=n=>{const t=n-t0;if(t>3000)return set(54);if(t>0){const i=K.findIndex(k=>k[0]>t),a=K[i-1],b=K[i],u=(t-a[0])/(b[0]-a[0]),s=u*u*(3-2*u);set(a[1]+(b[1]-a[1])*s)}intro=requestAnimationFrame(f)};intro=requestAnimationFrame(f)});
+if(!calm)addEventListener('load',()=>{const t0=performance.now()+500,K=[[0,mid],[900,80],[2100,28],[3000,mid]];
+  const f=n=>{const t=n-t0;if(t>3000)return set(mid);if(t>0){const i=K.findIndex(k=>k[0]>t),a=K[i-1],b=K[i],u=(t-a[0])/(b[0]-a[0]),s=u*u*(3-2*u);set(a[1]+(b[1]-a[1])*s)}intro=requestAnimationFrame(f)};intro=requestAnimationFrame(f)});
+set(mid);
 /* story */
 const S=[[2,'Inside my consultation','He shows her what he would change'],[5,'Why I finally got a facelift','The double chin she kept seeing on camera'],[1,'My husband did my facelift','Why everyone around her was nervous'],[4,'Awake during my facelift','What hurt and what didn’t'],[3,'Was it worth it?','Kerry before asks Kerry after'],[7,'Why I didn’t wait until 60','What younger skin changes'],[6,'Would you recommend it?','Her answer, 20 days on']],
  T={1:'0:47',2:'0:40',3:'0:31',4:'0:43',5:'0:55',6:'0:57',7:'0:35'};
